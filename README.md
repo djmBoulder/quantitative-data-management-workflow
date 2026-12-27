@@ -4,7 +4,7 @@ This is the public faculty review copy of the course, including instructor guida
 
 A course in reproducible data management for graduate students in the social sciences and anyone preparing for graduate-level quantitative methods courses taught in Stata or R. No prior coding experience is required.
 
-Donald Mather, Statistics Consultant, Computing & Research Services, Institute of Behavioral Science, University of Colorado Boulder
+Author: Donald Mather, Statistics Consultant, Computing & Research Services, Institute of Behavioral Science, University of Colorado Boulder
 
 ## Course Availability
 
